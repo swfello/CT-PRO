@@ -1,6 +1,7 @@
 // CONFIGURA AQUÍ
-const API='';  // URL /exec de Apps Script
-const ESCUELA='CONALEP 145', PROFE='Profe Fello', ASIG='Desarrollo web';
+const API='https://script.google.com/macros/s/AKfycbz12S2e2RMf3a3zYGNkxXxzApyTojVqvmVR6BtuDOiht_Ne5moUMz_29x7QIACoudXL8A/exec';  // URL /exec de Apps Script
+const ESCUELA='ESC.SEC. GENERAL FELIPE CARRILLO PUERTO', PROFE='PROFA LUPITA';
+
 
 const $=s=>document.querySelector(s), app=$('#app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);

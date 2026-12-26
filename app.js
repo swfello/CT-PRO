@@ -1,6 +1,6 @@
 // CONFIGURA AQUÍ
 const API='https://script.google.com/macros/s/AKfycbyrbVMwk3WAm6KA_5U_cafrSkF_8vTEH881ZHJrktDkXqMAR9oX3Cjjeh5EmkAykTemwA/exec';  // URL /exec de Apps Script
-const ESCUELA='ESC.SEC. GENERAL FELIPE CARRILLO PUERTO', PROFE='PROFA LUPITA', ASIG='Desarrollo web';
+const ESCUELA='ESC.SEC. GENERAL FELIPE CARRILLO PUERTO', PROFE='PROFA LUPITA', ASIG='MATEMÁTICAS';
 
 
 const $=s=>document.querySelector(s), app=$('#app');

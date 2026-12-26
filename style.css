@@ -16,3 +16,6 @@ canvas{width:100%;border-radius:14px}
 #toast{position:fixed;bottom:84px;left:16px;right:16px;text-align:center;background:var(--gold);color:#000;padding:12px;border-radius:12px;opacity:0;pointer-events:none;transition:.3s}#toast.on{opacity:1}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{body{background:#fff}header,nav,#toast,main>:not(#pw),#pw button{display:none!important}canvas{height:95vh;width:auto}}
+.grid{overflow:auto;max-height:65vh}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ffffff25;padding:6px;text-align:center;min-width:44px}
+tr>th:first-child{position:sticky;left:0;background:#10214a;text-align:left;min-width:140px;font-weight:600}tr:first-child th{position:sticky;top:0;background:#10214a;z-index:1}tr:first-child th:first-child{z-index:2}
+td input{width:28px;min-height:28px;margin:0;accent-color:var(--gold)}

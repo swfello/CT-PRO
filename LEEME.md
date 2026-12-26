@@ -19,8 +19,8 @@ Abre la URL en Chrome > menú > Instalar aplicación.
 Entra a pwabuilder.com, pega la URL, elige Android y descarga el paquete. Guarda la llave de firma.
 
 ## Uso
-Alumnos (el grupo se crea al registrar) > Tareas > Entregas > Resumen. Entrega a cada alumno su matrícula y PIN en privado.
+Alumnos > Tareas > Entregas > Resumen. Entrega a cada alumno su PIN en privado. ASIG (asignatura) se cambia en app.js.
 Al cambiar archivos, sube el número de V en service-worker.js. Si cambias Code.gs, publica una nueva versión de la implementación.
 
 ## Privacidad
-Son datos de menores: no compartas la hoja, pide autorización para usar fotos y para publicar pósters.
+Son datos de menores: no compartas la hoja, pide autorización para publicar pósters.
